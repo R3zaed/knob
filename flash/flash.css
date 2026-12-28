@@ -5,6 +5,7 @@
 body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 system-ui, "Segoe UI", "Noto Sans", sans-serif; }
 main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
 header { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 14px; }
 h1 { margin: 0; font-size: 28px; line-height: 1.2; }
 li { margin: 6px 0; }
 button { font: inherit; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); cursor: pointer; }

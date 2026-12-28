@@ -11,7 +11,7 @@ body:
     id: app
     attributes:
       label: Версия приложения / App version
-      placeholder: 0.3.9
+      placeholder: 0.3.10
     validations:
       required: true
   - type: input

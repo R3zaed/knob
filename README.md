@@ -1,3 +1,5 @@
+<img src="images/knob-icon.png" width="160" alt="Шайба">
+
 # Шайба \ Knob
 
 [Русский](#русский) · [English](#english)
