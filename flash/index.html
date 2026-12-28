@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Шайба \ Knob: прошивка</title>
+<link rel="icon" href="../images/knob-track.png">
+<link rel="stylesheet" href="flash.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1 data-t="title"></h1>
+    <div class="langs"><button type="button" data-lang="ru">Русский</button><button type="button" data-lang="en">English</button></div>
+  </header>
+  <p data-t="intro"></p>
+  <p id="unsupported" class="note bad" data-t="unsupported" hidden></p>
+
+  <ol>
+    <li data-t="step1"></li>
+    <li data-t="step2"></li>
+    <li data-t="step3"></li>
+  </ol>
+
+  <label class="check"><input type="checkbox" id="backup" checked> <span data-t="backup"></span></label>
+  <p><button type="button" id="flash" class="main" data-t="flash"></button></p>
+  <p class="tip" data-t="flip"></p>
+
+  <section id="work" hidden>
+    <progress id="bar" max="100" value="0"></progress>
+    <p id="status" class="note" role="status"></p>
+    <p id="saved" hidden><a id="savedLink"></a></p>
+    <p id="again" hidden><button type="button" id="force" data-t="force"></button></p>
+  </section>
+
+  <details>
+    <summary data-t="restoreTitle"></summary>
+    <p data-t="restoreText"></p>
+    <p><input type="file" id="file" accept=".bin"> <button type="button" id="restore" data-t="restore"></button></p>
+  </details>
+  <details>
+    <summary data-t="logTitle"></summary>
+    <pre id="log"></pre>
+  </details>
+  <p class="foot"><a href="https://github.com/R3zaed/knob" data-t="repo"></a></p>
+</main>
+<script type="module" src="flash.js"></script>
+</body>
+</html>
