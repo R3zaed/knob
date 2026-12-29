@@ -69,7 +69,7 @@ The source is at the top, the title and artist are below it, and the cover art i
 </tr>
 <tr>
 <td valign="top">The ring changes the car volume.</td>
-<td valign="top">The volume is only displayed: the app is not allowed to change it. This happens on GWM after a regular installation.</td>
+<td valign="top">The volume is only displayed: the app is not allowed to change it. This happens on GWM after a regular installation, see <a href="GWM.en.md">the way with volume control</a>.</td>
 </tr>
 </table>
 

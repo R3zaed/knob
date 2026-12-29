@@ -71,6 +71,9 @@ adb shell cmd notification allow_listener dev.knob.companion/dev.knob.companion.
 
 После такой установки на GWM громкость на контроллере только показывается, а обновление приложения нужно подтверждать на экране.
 
+**GWM с регулировкой громкости.** Есть [отдельный способ установки](GWM.md): ручка меняет громкость, приложение обновляется само. Он
+записывает приложение в системный раздел магнитолы и подходит только для GWM на Android 9. Сначала прочитайте там про риск.
+
 ### Сообщить о проблеме
 
 В приложении нажмите «Сообщить о проблеме» и наведите камеру телефона на код: откроется
@@ -145,6 +148,9 @@ adb shell cmd notification allow_listener dev.knob.companion/dev.knob.companion.
 ```
 
 Installed this way on GWM, the volume is only displayed on the controller, and app updates have to be confirmed on the screen.
+
+**GWM with volume control.** There is [another way to install](GWM.en.md): the ring changes the volume and the app updates itself. It writes
+the app to the system partition of the head unit and is only for GWM with Android 9. Read about the risk there first.
 
 ### Report a problem
 
