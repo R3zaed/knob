@@ -12,6 +12,7 @@ it the track name, cover art and volume. The interface is in Russian, so the lab
 - [Source menu](#source-menu)
 - [Radio](#radio)
 - [Bluetooth from a phone](#bluetooth-from-a-phone)
+- [Phone call](#phone-call)
 - [Settings](#settings)
 - [The app](#the-app)
 - [Updates](#updates)
@@ -104,7 +105,7 @@ Which sources appear depends on the head unit. In the pictures: “Радио”
 
 <img src="images/knob-radio.png" width="260" alt="Radio screen">
 
-While the radio (“Радио”) is playing, the screen shows the frequency and the buttons control the radio itself:
+While the radio (“Радио”) is playing, the screen shows the frequency or the station name, and the buttons control the radio itself:
 
 - the middle button pauses the radio and turns it back on;
 - ⏭ and ⏮ (or swipes left and right) switch to the next and previous found station.
@@ -112,14 +113,27 @@ While the radio (“Радио”) is playing, the screen shows the frequency an
 Run the station search once on the car radio screen to fill the list. Until then the buttons search for a station themselves, and the
 frequency is not shown after such a search. Favourites of the radio app are not available to the controller.
 
-GWM is different for now. The buttons control the radio only if it was turned on from the controller menu. Instead of a pause the sound
-is muted, and the app needs permission to change the volume for that. Station search is not available, use the car screen.
+GWM is slightly different:
+
+- ⏭ and ⏮ search for the next station on the air, which takes a couple of seconds. The name changes once the radio has found it;
+- instead of a pause the sound is muted, and the app needs permission to change the volume for that;
+- turning the radio on from the menu does not open the radio screen on the head unit.
 
 ## Bluetooth from a phone
 
 <img src="images/knob-bluetooth.png" width="260" alt="Music from a phone">
 
 The buttons and swipes control the player on the phone. The car does not pass the cover art over Bluetooth, so a picture is shown instead.
+
+## Phone call
+
+During a call through the car the screen shows “Звонок” (Call) instead of the music, and “Входящий звонок” (Incoming call) while it
+rings. The ring changes the call volume if the app is allowed to change the volume.
+
+The middle button turns the microphone off and on during the call. This is a new feature and we have not tried it on a live call yet: the
+first time, ask the other person whether they can hear you. The microphone comes back on by itself after the call. The other buttons and
+source selection do nothing during a call. You cannot answer or end a call from the controller. The app does not ask for the caller’s
+number or name.
 
 ## Settings
 
@@ -156,14 +170,15 @@ Bluetooth by itself. The mode is detected automatically, change it only if the m
 
 ## The app
 
-<img src="images/app-update.png" width="330" alt="Mode, updates and feedback">
+<img src="images/app-update.png" width="420" alt="Checking for updates in the app">
 
-Scroll the left column down. Here you can change the mode, check for updates (“Проверить обновления”) and report a problem
-(“Сообщить о проблеме”). Leave the backup server field (“Запасной сервер”) empty unless you were asked to fill it in.
+The update check (“Проверить обновления”) is at the very top of the left column. The controller connection and permissions come next.
+Further down you can change the mode and report a problem (“Сообщить о проблеме”). Leave the backup update server field (“Запасной сервер
+обновлений”) empty unless you were asked to fill it in.
 
 ## Updates
 
-The app checks for updates several times a day. To check now, tap “Проверить обновления”.
+The app checks for updates several times a day and when you open it. To check now, tap “Проверить обновления”.
 
 - **App.** The head unit may ask you to confirm the installation.
 - **Controller.** The firmware is sent over Bluetooth and takes about three minutes. Keep the controller nearby and do not turn it off. If
